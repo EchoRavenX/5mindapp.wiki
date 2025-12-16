@@ -36,11 +36,12 @@ cd 5mindapp
 ```bash
 ./packagedeb.sh
 ```
+5. (Optional) Build flatpak package:
 
+```bash
+./packageflatpak.sh
+```
 
-### Roadmap
-
-* Full **Flatpak support** to allow easier installation across Linux distributions.
 
 ### License
 
