@@ -8,7 +8,7 @@ Welcome to the 5mindapp wiki!
 ### Features
 
 * Native Linux desktop client
-* AppImage and Debian packaging support
+* AppImage and Debian and arch  packaging support
 * Lightweight and efficient
 
 ### Installation
@@ -24,19 +24,7 @@ git clone https://github.com/EchoRavenX/5mindapp.git
 ```bash
 cd 5mindapp
 ```
-
-3. Build the AppImage:
-
-```bash
-./package.sh
-```
-
-4. (Optional) Build Debian package:
-
-```bash
-./packagedeb.sh
-```
-5. (Optional) Build flatpak package:
+3.  Build flatpak package:
 
 ```bash
 ./packageflatpak.sh
